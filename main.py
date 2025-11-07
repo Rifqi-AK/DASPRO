@@ -1,4 +1,4 @@
-
+print("selamat datang di sistem")
 print('Hallo kak' + str(input('siapa nama kamu')))
 
 uang_saku = input('berapa uang di dompet kamu sekarang:')
