@@ -1,0 +1,5 @@
+X=input("Masukkan angka pertama anda ")
+Y=input("Masukkan angka kedua anda ")
+Z=input("Masukkan angka ketiga anda ")
+Total=(int(X)+int(Y)+int(Z))
+print("Maka Hasilnya adalah " + str(Total))
